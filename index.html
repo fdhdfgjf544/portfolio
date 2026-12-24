@@ -193,6 +193,41 @@
   .card-fail span{font-size:.68rem;color:var(--muted)}
   .card-fail a{color:#ffb38a;font-size:.72rem;font-weight:700}
 
+
+  /* ---------- contact ---------- */
+  .contact{margin-top:clamp(46px,6vw,74px);border-top:1px solid var(--line);
+    padding-top:clamp(26px,3.6vw,40px);padding-bottom:clamp(30px,4vw,44px)}
+  .contact-title{margin:0;font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.1;font-weight:800}
+  .contact-sub{margin:12px 0 24px;max-width:54ch;color:var(--muted);font-size:clamp(.92rem,1.6vw,1rem)}
+  .contact-sub b{color:#ffcdb4;font-weight:600}
+  .actions{display:grid;grid-template-columns:1fr;gap:10px;max-width:760px;margin:0;padding:0;list-style:none}
+  @media (min-width:720px){.actions{grid-template-columns:1.6fr 1fr 1fr 1fr}}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 18px;
+    border-radius:14px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.04);
+    color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:700;
+    transition:background .2s,border-color .2s,transform .2s}
+  .btn svg{flex:none}
+  .btn:hover,.btn:focus-visible{background:rgba(255,74,20,.13);border-color:rgba(255,138,0,.55);transform:translateY(-1px)}
+  .btn-primary{background:linear-gradient(135deg,var(--red),var(--orange));color:#190705;
+    border-color:transparent;box-shadow:0 16px 38px -20px rgba(255,45,15,.95)}
+  .btn-primary:hover,.btn-primary:focus-visible{background:linear-gradient(135deg,#ff3f22,#ff9a20);
+    border-color:transparent;box-shadow:0 18px 42px -18px rgba(255,74,20,1)}
+  .btn-primary small{display:block;font-size:.7rem;font-weight:600;opacity:.72;letter-spacing:.02em}
+  .btn-primary .lbl{display:flex;flex-direction:column;line-height:1.15;text-align:start}
+  .number{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}
+  .num-lbl{font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#ffb38a}
+  .num-tel{font-size:clamp(1.05rem,2.1vw,1.32rem);font-weight:700;color:var(--ink);
+    text-decoration:none;letter-spacing:.02em;font-variant-numeric:tabular-nums;
+    border-bottom:1px solid rgba(255,138,0,.35);padding-bottom:2px}
+  .num-tel:hover{border-bottom-color:var(--orange)}
+  .num-local{color:var(--muted);font-size:.84rem;font-variant-numeric:tabular-nums}
+  .copy{appearance:none;cursor:pointer;font:inherit;font-size:.76rem;font-weight:700;
+    padding:7px 14px;border-radius:999px;color:#ffcdb4;background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.16);transition:background .2s,border-color .2s,color .2s}
+  .copy:hover{background:rgba(255,74,20,.16);border-color:rgba(255,138,0,.55);color:var(--ink)}
+  .copy.done{color:#1a0705;background:linear-gradient(135deg,var(--red),var(--orange));border-color:transparent}
+  @media (max-width:480px){.number{gap:8px 10px}}
+
   /* ---------- footer ---------- */
   .footer{margin-top:clamp(44px,6vw,72px);border-top:1px solid var(--line);
     padding:26px 0 40px;text-align:center;color:var(--muted);font-size:.8rem}
@@ -521,6 +556,23 @@
     </section>
   </main>
 
+  <section class="contact" id="contact">
+    <h2 class="contact-title">Let's work together</h2>
+    <p class="contact-sub">Open for short-form vertical edits and motion design.<br><b>WhatsApp is the fastest way to reach me.</b></p>
+    <ul class="actions">
+      <li><a class="btn btn-primary" href="https://wa.me/201021397066" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.2 4.9 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.4-3-1.4-4.6C3.3 7.2 7.2 3.3 12 3.3s8.7 3.9 8.7 8.7-3.9 8.2-8.7 8.2z"/><path d="M16.9 14.2c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.3.4-.4.1-.1.2-.3.3-.4.1-.2 0-.3 0-.4 0-.1-.6-1.4-.8-1.9-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.7 4.2 3.6 2 .8 2.4.7 2.9.6.4-.1 1.4-.6 1.6-1.2.2-.6.2-1 .1-1.2-.1-.1-.2-.2-.3-.3z"/></svg><span class="lbl">WhatsApp<small>Chat on +20 102 139 7066</small></span></a></li>
+      <li><a class="btn" href="tel:+201021397066"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.6l2.1.1c.5 0 .9.4 1 .8l.7 2.6c.1.4 0 .9-.3 1.2l-1.2 1.2c1 2 2.6 3.6 4.6 4.6l1.2-1.2c.3-.3.8-.4 1.2-.3l2.6.7c.4.1.8.5.8 1l.1 2c0 .6-.5 1.1-1.1 1.1C11.6 17.4 6.6 12.4 5.5 4.7c0-.6.5-1.1 1.1-1.1z"/></svg>Call</a></li>
+      <li><a class="btn" href="https://www.facebook.com/mohamedgamal2036" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21.5v-7.6h2.6l.4-3h-3V9c0-.9.2-1.5 1.5-1.5h1.6V4.8c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.1H7.7v3h2.6v7.6h3.3z"/></svg>Facebook</a></li>
+      <li><a class="btn" href="https://www.instagram.com/mo7amed_660/" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a></li>
+    </ul>
+    <div class="number">
+      <span class="num-lbl">Phone</span>
+      <a class="num-tel" href="tel:+201021397066">+20 102 139 7066</a>
+      <span class="num-local">01021397066 in Egypt</span>
+      <button class="copy" type="button" data-copy="+20 102 139 7066" aria-label="Copy phone number">Copy number</button>
+    </div>
+  </section>
+
   <footer class="footer">
     <div><span class="by">By Mohamed Gamal</span><span class="dot" aria-hidden="true"></span>2026</div>
   </footer>
@@ -606,6 +658,51 @@
       delete card.dataset.busy;
     });
   });
+
+
+  /* copy the phone number */
+  var copyBtn = document.querySelector(".copy");
+  if (copyBtn) {
+    var resetLabel = function () {
+      window.setTimeout(function () { copyBtn.textContent = "Copy number"; copyBtn.classList.remove("done"); }, 1800);
+    };
+    var mark = function (label, good) {
+      copyBtn.textContent = label;
+      copyBtn.classList.toggle("done", !!good);
+      resetLabel();
+    };
+    var legacy = function () {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = copyBtn.getAttribute("data-copy") || "";
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed"; ta.style.top = "-1000px";
+        document.body.appendChild(ta); ta.select();
+        var done = document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (done) { mark("Copied", true); } else { mark("Select the number", false); }
+      } catch (err) { mark("Select the number", false); }
+    };
+    copyBtn.addEventListener("click", function () {
+      var text = copyBtn.getAttribute("data-copy") || "";
+      var settled = false;
+      var timer = window.setTimeout(function () { if (!settled) { settled = true; legacy(); } }, 1200);
+      var done = function () {
+        window.clearTimeout(timer);
+        if (settled) return;
+        settled = true; mark("Copied", true);
+      };
+      var failed = function () {
+        window.clearTimeout(timer);
+        if (settled) return;
+        settled = true; legacy();
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try { navigator.clipboard.writeText(text).then(done, failed); }
+        catch (err) { failed(); }
+      } else { failed(); }
+    });
+  }
 
   /* smooth anchor scroll that respects the sticky-free layout */
   document.querySelectorAll('a[href^="#"]').forEach(function (a) {
